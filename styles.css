@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    line-height: 1.6;
+}
+
+#encabezado {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.contenedor {
+    width: 80%;
+    margin: 20px;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    padding: 10px;
+}
+
+
+nav ul {
+    list-style: none;
+    text-align: center;
+    padding: 10px;
+    background-color: #ddd;
+}
+
+nav il {
+display: inline-block;
+}
+
+.caja > p {
+color: blue;
+border-bottom: 2px solid blue;
+}
+
+.caja {
+    border: 2px dashed #666;
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #e9e9e9;
+}
+
+[atributo-ejemplo="valor"] {
+    background-color: #ffffcc;
+    border: 1px solid orange;
+    padding: 10px;
+    color: darkorange;
+    font-weight: bold;
+}
+
+h3 + p {
+    font-style: italic;
+    color: red;
+}
+
+h3 ~ p {
+    margin-left: 20px;
+}
+
+.destacado {
+    font-size: 1.2em;
+    color: purple;
+    text-align: right;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
